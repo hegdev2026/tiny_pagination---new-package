@@ -1,4 +1,9 @@
 # Tiny Pagination
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hegdev2026/tiny_pagination---new-package/main/doc/demo.gif" alt="tiny_pagination demo">
+</p>
+
 A lightweight, customizable, and responsive pagination widget for Flutter, designed to be highly flexible and easy to integrate into any list or data-driven UI.
 
 **Overview**: 
